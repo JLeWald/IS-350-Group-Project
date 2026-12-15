@@ -175,44 +175,9 @@ public class TitleScreen extends JPanel {
 
         g2.drawString(playText, playX, playY);
         int settingsX = (getWidth() - buttonWidth) / 2;
-        int settingsY = 500;
 
-        settingsButton = new Rectangle(
-                settingsX,
-                settingsY,
-                buttonWidth,
-                buttonHeight);
-
-        g2.setColor(buttonColor);
-        g2.fillRoundRect(
-                settingsX,
-                settingsY,
-                buttonWidth,
-                buttonHeight,
-                20,
-                20);
-
-        g2.setColor(Color.BLACK);
-        g2.drawRoundRect(
-                settingsX,
-                settingsY,
-                buttonWidth,
-                buttonHeight,
-                20,
-                20);
-
-        String settingsText = "Settings";
-
-        FontMetrics settingsFM = g2.getFontMetrics();
-
-        int settingsTextX = settingsX +
-                (buttonWidth - settingsFM.stringWidth(settingsText)) / 2;
-
-        int settingsTextY = settingsY +
-                ((buttonHeight - settingsFM.getHeight()) / 2)
-                + settingsFM.getAscent();
-
-        g2.drawString(settingsText, settingsTextX, settingsTextY);
+        //was settings button
+    
         int exitX = (getWidth() - buttonWidth) / 2;
         int exitY = 600;
 
