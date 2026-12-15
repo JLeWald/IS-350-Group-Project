@@ -330,7 +330,6 @@ public SudokuBoard(int difficulty) {
                     buttonWidth, buttonHeight,
                     8, 8);
 
-            // Number button outline
             g2.setColor(Color.BLACK);
             g2.setStroke(new BasicStroke(2f));
 
