@@ -42,24 +42,18 @@ public class TitleScreen extends JPanel {
             @Override
             public void mouseClicked(MouseEvent e) {
 
-                // Check whether the Play button was clicked
                 if (playButton != null &&
                         playButton.contains(e.getPoint())) {
 
                     Display display =
                             (Display) SwingUtilities.getWindowAncestor(TitleScreen.this);
-
-                    // Make sure the main window exists before changing screens
                     if (display != null) {
                         display.showDifficultyScreen();
                     }
                 }
 
-                // Check whether the Exit button was clicked
                 if (exitButton != null &&
                         exitButton.contains(e.getPoint())) {
-
-                    // Close the application
                     System.exit(0);
                 }
             }
