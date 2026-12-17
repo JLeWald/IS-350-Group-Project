@@ -1,3 +1,34 @@
+This is built as a GUI application for 3 games
+
+# Picture Matching
+
+## How to play
+Clone repo into Java JDK 27.0.1
+
+1. Left-Click Picture Matching.
+2. Left-Click on any 2 of the 16 squares to reveal cards to attempt a match.
+3. Remember positions until you have turned over all 16 cards.
+
+## You may Left-Click New Game if you wish to restart
+# Or if you wish, you may Left or Right-Click "Navigation" to
+# either return to return to game selection or exit the program
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Sudoku Game
 
 ## How to play
